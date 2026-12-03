@@ -4,8 +4,8 @@ title: "usedby public AI adoption sample"
 type: dataset
 authors:
   - name: usedby
-version: "2026.11.12.5"
-date-released: "2026-11-12"
+version: "2026.12.03"
+date-released: "2026-12-03"
 license: CC-BY-4.0
 url: "https://github.com/ckrzento/usedby-ai-adoption-sample"
 repository-code: "https://github.com/ckrzento/usedby-ai-adoption-sample"

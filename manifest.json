@@ -226,7 +226,7 @@
   "selection_bias": "Category-balanced catalog subset; public evidence only; first-page proof-strength ordering; CONFIRMED with public source and check date only. Not representative of adoption or market share.",
   "freshness": "Per-row checked/verified/captured dates; collected_at is retrieval, not verification. No global transactional snapshot.",
   "license": "CC-BY-4.0",
-  "data_sha256": "f8bd4d826513bb8e95ce9bfc88d30177cb217120c36c0063f242627154f8e038",
+  "data_sha256": "c26f29b6a17a0efc9fc5b259533d48a82ff5d9781fa4d7a02d1299e0ee7c003a",
   "receipts": [
     {
       "tool_slug": "abnormal-ai",
@@ -1622,12 +1622,13 @@
     }
   ],
   "source_review": {
-    "review_date": "2026-11-12",
-    "reviewed_rows": 552,
-    "distinct_urls": 524,
+    "review_date": "2026-12-03",
+    "reviewed_rows": 556,
+    "distinct_urls": 528,
     "retained": 500,
-    "excluded": 52,
-    "original_input_sha256": "684def94f0da732f1a9d1c93da09175f4328338086f2a8e10b6ae198a4e405d2"
+    "excluded": 56,
+    "original_input_sha256": "684def94f0da732f1a9d1c93da09175f4328338086f2a8e10b6ae198a4e405d2",
+    "sha256": "63dc47cecb6a61eea0a9122751814860bb709c2d1b46634f2f1b55ee7074c51c"
   },
   "backfill": {
     "previous_release_sha256": "b1bf823536b0a1f3644cf78de7ba542c6001acfab362407aefe472cbcd42bfe8",
@@ -1653,18 +1654,751 @@
     "collected_through": "2026-11-12T14:58:47.198105+00:00"
   },
   "latest_source_review": {
-    "reviewed_at": "2026-11-12T15:59:03.694398+00:00",
-    "input_data_sha256": "49994603fa6c6b9745aebbd14871702421372dac2cbf70b4ad74baa97cc675d0",
+    "reviewed_at": "2026-12-03T11:19:04.280832+00:00",
+    "input_data_sha256": "f8bd4d826513bb8e95ce9bfc88d30177cb217120c36c0063f242627154f8e038",
     "input_rows": 500,
-    "confirmed_claims_checked": 500,
-    "retained": 499,
-    "replaced": 1,
-    "alternate_source_urls": 3,
-    "comparison_counts": {
-      "identical": 470,
-      "blocked": 10,
-      "inspect": 3,
-      "stable passage": 17
+    "confirmed_claims_checked": 504,
+    "retained": 496,
+    "replaced": 4,
+    "alternate_source_urls": 7,
+    "review_method": "Every relationship checked against current public claim data and primary-page body; changed and ambiguous pages inspected, transient errors retried, indexed primary bodies used where direct reads were blocked. No inference of continuing spend or company-wide deployment.",
+    "replacement_pairs": [
+      {
+        "removed_claim_id": "cmuyk6j8000uapd1oe8zrssa0",
+        "added_claim_id": "cmw620imi00fxsb4e84fhcwpg"
+      },
+      {
+        "removed_claim_id": "cmuyk6i2m00u6pd1o1gpjn9nh",
+        "added_claim_id": "cmuyk65ue00svpd1oyg22nibv"
+      },
+      {
+        "removed_claim_id": "cmuyqfqaz01gvsg1ouwslbtgz",
+        "added_claim_id": "cmuyqeku701e6sg1o34thp6fd"
+      },
+      {
+        "removed_claim_id": "cmwd5phgr0080uh4eziof00ft",
+        "added_claim_id": "cmwd5nwtb004euh4e9ht2lkh1"
+      }
+    ]
+  },
+  "source_review_history": [
+    {
+      "reviewed_at": "2026-11-12T15:59:03.694398+00:00",
+      "input_data_sha256": "49994603fa6c6b9745aebbd14871702421372dac2cbf70b4ad74baa97cc675d0",
+      "input_rows": 500,
+      "confirmed_claims_checked": 500,
+      "retained": 499,
+      "replaced": 1,
+      "alternate_source_urls": 3,
+      "comparison_counts": {
+        "identical": 470,
+        "blocked": 10,
+        "inspect": 3,
+        "stable passage": 17
+      }
     }
-  }
+  ],
+  "maintenance_api_receipts": [
+    {
+      "tool_slug": "abnormal-ai",
+      "url": "https://www.usedby.ai/api/v1/tools/abnormal-ai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:16.614198+00:00",
+      "sha256": "3be06b6c69146982a4927820134eb20574e97b2f71089c36042cc1e4d81d112a",
+      "rows_read": 43
+    },
+    {
+      "tool_slug": "abridge",
+      "url": "https://www.usedby.ai/api/v1/tools/abridge/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:19.135947+00:00",
+      "sha256": "b16bb3ea8fce1da34b7ae5c75abeae111ca643f539be213f73d043b290267bf8",
+      "rows_read": 37
+    },
+    {
+      "tool_slug": "adobe-firefly",
+      "url": "https://www.usedby.ai/api/v1/tools/adobe-firefly/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:22.521811+00:00",
+      "sha256": "0d32ce6e195fa6cec637636cac0b0cf75a87009ae21652575e8b29935d04a130",
+      "rows_read": 18
+    },
+    {
+      "tool_slug": "amplemarket",
+      "url": "https://www.usedby.ai/api/v1/tools/amplemarket/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:26.386643+00:00",
+      "sha256": "742e49009766a77e1b5651e1bfaf5d6d380d43b37c18528038fcfd6aeb47a9da",
+      "rows_read": 71
+    },
+    {
+      "tool_slug": "attio",
+      "url": "https://www.usedby.ai/api/v1/tools/attio/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:30.058470+00:00",
+      "sha256": "6de467d20738e3847a7bb278d468bc84bac9aac886ab5c1e094c8cc5d7cc38ec",
+      "rows_read": 21
+    },
+    {
+      "tool_slug": "augment-code",
+      "url": "https://www.usedby.ai/api/v1/tools/augment-code/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:33.746675+00:00",
+      "sha256": "a08ab86a735c97285e624ef0c2db2977bf7319d3a5fc29268b94fead09108b5b",
+      "rows_read": 29
+    },
+    {
+      "tool_slug": "baseten",
+      "url": "https://www.usedby.ai/api/v1/tools/baseten/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:37.205742+00:00",
+      "sha256": "55ffafc6b89c13fec28216e4a1bbfb35f9ed2b9f446bfc392fc22ae0a2507909",
+      "rows_read": 80
+    },
+    {
+      "tool_slug": "beamery",
+      "url": "https://www.usedby.ai/api/v1/tools/beamery/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:40.802943+00:00",
+      "sha256": "8c20c5ba025d0ab5d7ae0d64e60a72fb3550700af6c11d97d9a57c18dfe3dbaa",
+      "rows_read": 29
+    },
+    {
+      "tool_slug": "beautiful",
+      "url": "https://www.usedby.ai/api/v1/tools/beautiful/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:44.467450+00:00",
+      "sha256": "9a9e0c1d5d8f419919b05accd6a9c603b39250322ee124bde33be72444d4cda4",
+      "rows_read": 36
+    },
+    {
+      "tool_slug": "braintrust",
+      "url": "https://www.usedby.ai/api/v1/tools/braintrust/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:48.214603+00:00",
+      "sha256": "db1598fe34fa3d2fe2b33a2d320dc077504f8b144867772e7752aadfb89f1310",
+      "rows_read": 49
+    },
+    {
+      "tool_slug": "brisk-teaching",
+      "url": "https://www.usedby.ai/api/v1/tools/brisk-teaching/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:51.493627+00:00",
+      "sha256": "4708a7dac7487f29c74fbd1ce864464c0135f6759de5771645ae89f9115e0cd3",
+      "rows_read": 9
+    },
+    {
+      "tool_slug": "c3-ai",
+      "url": "https://www.usedby.ai/api/v1/tools/c3-ai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:54.890037+00:00",
+      "sha256": "4419228f8d15ec05a6342d9a1bc662d330a1c961f6f3a3322025bf8d1bccc759",
+      "rows_read": 43
+    },
+    {
+      "tool_slug": "canva",
+      "url": "https://www.usedby.ai/api/v1/tools/canva/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:03:58.551941+00:00",
+      "sha256": "731a0aec2538b93030d2d0889f2e06ba585ab4031b6c0fb581060133a166609f",
+      "rows_read": 22
+    },
+    {
+      "tool_slug": "cartesia",
+      "url": "https://www.usedby.ai/api/v1/tools/cartesia/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:02.360966+00:00",
+      "sha256": "079487288d8f1386a21b18c171e859a16db0c7ae65f81848e42dbf246e892990",
+      "rows_read": 46
+    },
+    {
+      "tool_slug": "celonis",
+      "url": "https://www.usedby.ai/api/v1/tools/celonis/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:05.824902+00:00",
+      "sha256": "b751adee382dcb00008facd791592a304238652ef7bb280f113dff001471478d",
+      "rows_read": 76
+    },
+    {
+      "tool_slug": "claude",
+      "url": "https://www.usedby.ai/api/v1/tools/claude/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:08.234261+00:00",
+      "sha256": "b6d5c3148bfba1b03b8e9647b61148df1f9b218c425c37be324ae0f0e0368dae",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "clay",
+      "url": "https://www.usedby.ai/api/v1/tools/clay/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:11.679833+00:00",
+      "sha256": "5f584fac8cfb5e6c967151bca0ddab0d1deaf8443ac4979f5a4375c00cbb6563",
+      "rows_read": 57
+    },
+    {
+      "tool_slug": "coderabbit",
+      "url": "https://www.usedby.ai/api/v1/tools/coderabbit/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:15.328220+00:00",
+      "sha256": "ed140ac8dfc3e0329e89af8ded00ce065dab4e28bf838cb491f2371f70c5b170",
+      "rows_read": 52
+    },
+    {
+      "tool_slug": "cognite",
+      "url": "https://www.usedby.ai/api/v1/tools/cognite/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:18.765174+00:00",
+      "sha256": "eba2aeefe0469fae0cb28015be5271225eee8f5fe1adce9e73141250d40ba0d0",
+      "rows_read": 26
+    },
+    {
+      "tool_slug": "cohere",
+      "url": "https://www.usedby.ai/api/v1/tools/cohere/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:22.330022+00:00",
+      "sha256": "a95e2084eb61519f8733b0e074ec968c5f076b0cb8f8750d540bebdbbbbb59eb",
+      "rows_read": 35
+    },
+    {
+      "tool_slug": "complyadvantage",
+      "url": "https://www.usedby.ai/api/v1/tools/complyadvantage/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:25.662678+00:00",
+      "sha256": "ef24db18d35a088f46ef1a04618aee60eb4d86b9de842fc6f0ad53978c254660",
+      "rows_read": 20
+    },
+    {
+      "tool_slug": "coveo",
+      "url": "https://www.usedby.ai/api/v1/tools/coveo/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:29.220927+00:00",
+      "sha256": "eebbca86ac7902ce39418e501bb26b7f65888615aaecb6342747d7d215d3fdcf",
+      "rows_read": 47
+    },
+    {
+      "tool_slug": "cursor",
+      "url": "https://www.usedby.ai/api/v1/tools/cursor/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:31.618146+00:00",
+      "sha256": "819fc78372e20a446a3ae507fbe6d288554b28d61c82fe4b16a51fa21c4317d5",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "cyberhaven",
+      "url": "https://www.usedby.ai/api/v1/tools/cyberhaven/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:34.961405+00:00",
+      "sha256": "29feb558ee7c6d23860469eb3b737634085349c16c632bfcadb371bda11bb254",
+      "rows_read": 12
+    },
+    {
+      "tool_slug": "cyera",
+      "url": "https://www.usedby.ai/api/v1/tools/cyera/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:38.284204+00:00",
+      "sha256": "927ca251451ae9a00db507910affb752bcb3812a37c25ce893dbad7f881aa885",
+      "rows_read": 26
+    },
+    {
+      "tool_slug": "deepl",
+      "url": "https://www.usedby.ai/api/v1/tools/deepl/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:41.845092+00:00",
+      "sha256": "7b9430f2c0e2ed9b6df6705eeb19005694b101d65ce3916f95f43a0fda2b2cd4",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "devrev",
+      "url": "https://www.usedby.ai/api/v1/tools/devrev/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:45.301662+00:00",
+      "sha256": "82cc8e2a815cbc991fc337e6aea974686ce509f0c74b377ef2ca6c0f6937b10d",
+      "rows_read": 41
+    },
+    {
+      "tool_slug": "dialpad",
+      "url": "https://www.usedby.ai/api/v1/tools/dialpad/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:48.919964+00:00",
+      "sha256": "1614412bc60275b937982be121d6813d2acc1b5c565449348279dfce73b89363",
+      "rows_read": 45
+    },
+    {
+      "tool_slug": "drata",
+      "url": "https://www.usedby.ai/api/v1/tools/drata/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:52.358965+00:00",
+      "sha256": "f2970c36a4e0610f3719a8248dd4abb63a15849c3b6e9aca3ee440a335812861",
+      "rows_read": 50
+    },
+    {
+      "tool_slug": "dust",
+      "url": "https://www.usedby.ai/api/v1/tools/dust/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:55.928112+00:00",
+      "sha256": "ab85beec075e5b895968cba32890584e9cad557561593b18e404a7e2fffba290",
+      "rows_read": 42
+    },
+    {
+      "tool_slug": "e2b",
+      "url": "https://www.usedby.ai/api/v1/tools/e2b/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:04:59.203006+00:00",
+      "sha256": "f633ea7ba8fedc4e5998f5aed54b2c2591a2d7bbbd3418d9077bc94604bed264",
+      "rows_read": 33
+    },
+    {
+      "tool_slug": "elevenlabs",
+      "url": "https://www.usedby.ai/api/v1/tools/elevenlabs/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:02.806219+00:00",
+      "sha256": "a8dd84d779897cdd5abfba5c36da481325869cb53b8019b96845fae689f5c1f9",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "exa",
+      "url": "https://www.usedby.ai/api/v1/tools/exa/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:06.207175+00:00",
+      "sha256": "32923b84e4bed1b092877bada84deacc2d209b0364f80d9686b29ac7c4364897",
+      "rows_read": 37
+    },
+    {
+      "tool_slug": "fellow",
+      "url": "https://www.usedby.ai/api/v1/tools/fellow/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:09.641956+00:00",
+      "sha256": "0a3e4ff94a5a43b33613c787f56fba1ab28dac6bcb5218d92e1a399dec265101",
+      "rows_read": 30
+    },
+    {
+      "tool_slug": "figma",
+      "url": "https://www.usedby.ai/api/v1/tools/figma/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:13.186215+00:00",
+      "sha256": "efc2b0c3813f74852b00d2c198bd56b21aa15d06faaf12d79a1083c7792659c0",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "fireflies",
+      "url": "https://www.usedby.ai/api/v1/tools/fireflies/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:16.656739+00:00",
+      "sha256": "20bd2daf6ea4e7cbb9c62424611fcd92fb4d087773865379beb3dbecf7f9afd3",
+      "rows_read": 75
+    },
+    {
+      "tool_slug": "floqast",
+      "url": "https://www.usedby.ai/api/v1/tools/floqast/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:20.450034+00:00",
+      "sha256": "07d3682467f20b2c42662005e4246670fa53b75244163d73510c4e7f197fd7f9",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "frase",
+      "url": "https://www.usedby.ai/api/v1/tools/frase/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:23.812041+00:00",
+      "sha256": "91bd09c240de9f17c00625fc7994fbe3e0f95d5c830cd4701fb591905b7c04a4",
+      "rows_read": 20
+    },
+    {
+      "tool_slug": "gemini",
+      "url": "https://www.usedby.ai/api/v1/tools/gemini/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:27.585281+00:00",
+      "sha256": "6298511221cd718acd5e4d6d99904d2adfda8dab017529f97bddec5a360a94f5",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "glean",
+      "url": "https://www.usedby.ai/api/v1/tools/glean/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:31.239301+00:00",
+      "sha256": "cf33cf21a88ca0a16717f2d751f8b7710df09afd4a33ed6c303ab384d1bcdfe0",
+      "rows_read": 64
+    },
+    {
+      "tool_slug": "gong",
+      "url": "https://www.usedby.ai/api/v1/tools/gong/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:34.660007+00:00",
+      "sha256": "1f18ea42a833d80ed0ac5ca5037513d74e011581d722c1a13dd91d2871c7dde4",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "gradient-ai",
+      "url": "https://www.usedby.ai/api/v1/tools/gradient-ai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:37.995782+00:00",
+      "sha256": "e1632f548bf68ecd68466e21ab8ae9040504762bcdd0b0abf250548841d0c6c0",
+      "rows_read": 19
+    },
+    {
+      "tool_slug": "h2o-ai",
+      "url": "https://www.usedby.ai/api/v1/tools/h2o-ai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:41.388935+00:00",
+      "sha256": "5a0d5203ac0dc7370356b7bddb5e417048eeb97b9b4221e01c7be2b3e38cf88a",
+      "rows_read": 53
+    },
+    {
+      "tool_slug": "harness",
+      "url": "https://www.usedby.ai/api/v1/tools/harness/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:44.949215+00:00",
+      "sha256": "2ab62b97bae3ae4fdee35a3949ed340f591842b20b8f068c1bd1d1dd8496ee6f",
+      "rows_read": 45
+    },
+    {
+      "tool_slug": "hex",
+      "url": "https://www.usedby.ai/api/v1/tools/hex/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:48.469065+00:00",
+      "sha256": "7dc795d0bfb08f7fbc772041944eb7a1815a587f6e03c5192fa5c54df1b8949d",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "hightouch",
+      "url": "https://www.usedby.ai/api/v1/tools/hightouch/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:52.371260+00:00",
+      "sha256": "2d4890914fc5e18e08756ac4bdc249724036a38c18dc0d8cd89fee8bae0a2b3f",
+      "rows_read": 65
+    },
+    {
+      "tool_slug": "horizon3-ai",
+      "url": "https://www.usedby.ai/api/v1/tools/horizon3-ai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:55.681206+00:00",
+      "sha256": "85dab4e67719acf357736f457c51d6217bd78284f1d32db064ee75bea2f0b5d0",
+      "rows_read": 11
+    },
+    {
+      "tool_slug": "hubspot",
+      "url": "https://www.usedby.ai/api/v1/tools/hubspot/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:05:59.122683+00:00",
+      "sha256": "c7b6a393d916495c33cd8dea75aea82391765b5317063777ec4337d94ad1fd8e",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "incident-io",
+      "url": "https://www.usedby.ai/api/v1/tools/incident-io/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:02.717742+00:00",
+      "sha256": "a479c1d813945071189c099aabf2b9acaa853d404b14c668d48736e1f2c0a624",
+      "rows_read": 53
+    },
+    {
+      "tool_slug": "intercom",
+      "url": "https://www.usedby.ai/api/v1/tools/intercom/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:06.329384+00:00",
+      "sha256": "c61c84448c09f7371afbe21ff24b1e6b73bffa324651b985db49c17b4505e88e",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "jasper",
+      "url": "https://www.usedby.ai/api/v1/tools/jasper/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:10.030975+00:00",
+      "sha256": "1bb0721a3a0ea93fafea2577216ac8f48c8d5e798c1dd275e0119fe72509a310",
+      "rows_read": 31
+    },
+    {
+      "tool_slug": "jotform",
+      "url": "https://www.usedby.ai/api/v1/tools/jotform/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:13.990088+00:00",
+      "sha256": "1f1b78fdb872e21a1367dc894e4d57e7ad02f60f4cd927f02f94152894ca07a7",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "legora",
+      "url": "https://www.usedby.ai/api/v1/tools/legora/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:16.551026+00:00",
+      "sha256": "475bdd21332b81524eb5f5285c9ff3e1614d212a9aeaa08934dd1f599cd20461",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "loopio",
+      "url": "https://www.usedby.ai/api/v1/tools/loopio/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:19.976821+00:00",
+      "sha256": "227a7abfa7350f759a2e39a65cabb843bc30b79db373e09a54c346c71c117baa",
+      "rows_read": 26
+    },
+    {
+      "tool_slug": "magicschool",
+      "url": "https://www.usedby.ai/api/v1/tools/magicschool/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:23.184694+00:00",
+      "sha256": "05842a8fecf88ef7a6f848b14e2a9f3eed3af4325329f631c570479ff888703b",
+      "rows_read": 26
+    },
+    {
+      "tool_slug": "make",
+      "url": "https://www.usedby.ai/api/v1/tools/make/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:26.809492+00:00",
+      "sha256": "18fe3127996c4844a1db144eb6910e29cf4d7507bd03c4156383de2418940828",
+      "rows_read": 77
+    },
+    {
+      "tool_slug": "metaview",
+      "url": "https://www.usedby.ai/api/v1/tools/metaview/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:30.496350+00:00",
+      "sha256": "2d88790a2ae9efa5cd43728cef447012344adb319178bbcc2c7474f194d91389",
+      "rows_read": 95
+    },
+    {
+      "tool_slug": "mindtickle",
+      "url": "https://www.usedby.ai/api/v1/tools/mindtickle/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:33.766257+00:00",
+      "sha256": "de8116bc072bcfd60a37bbb923ff84c00957f10ff6e0a3c400eef2697d5e1286",
+      "rows_read": 31
+    },
+    {
+      "tool_slug": "mistral",
+      "url": "https://www.usedby.ai/api/v1/tools/mistral/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:37.327182+00:00",
+      "sha256": "c17c6f190b93af030c5d47117106182ebab595def6a55979018285f6951e8508",
+      "rows_read": 45
+    },
+    {
+      "tool_slug": "movable-ink",
+      "url": "https://www.usedby.ai/api/v1/tools/movable-ink/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:40.991076+00:00",
+      "sha256": "fadd0144ec5ad4fa600a9f23ddd53775d0696edf303826a5dc24256052351b87",
+      "rows_read": 66
+    },
+    {
+      "tool_slug": "moveworks",
+      "url": "https://www.usedby.ai/api/v1/tools/moveworks/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:44.518154+00:00",
+      "sha256": "43ac369f36d981f7802af4140c839c018fde157d596dd8948f98b0122d5d4896",
+      "rows_read": 71
+    },
+    {
+      "tool_slug": "nebius",
+      "url": "https://www.usedby.ai/api/v1/tools/nebius/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:48.337668+00:00",
+      "sha256": "aed867504779e934d9a159b5248e11d3c86f72563d7d44de94d286e227be9d51",
+      "rows_read": 55
+    },
+    {
+      "tool_slug": "neural-concept",
+      "url": "https://www.usedby.ai/api/v1/tools/neural-concept/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:51.593853+00:00",
+      "sha256": "4ea0597a0cbb4e24ce488701ced8c6f8f55785ad37bfe1fd280bad8280088bde",
+      "rows_read": 19
+    },
+    {
+      "tool_slug": "notable-health",
+      "url": "https://www.usedby.ai/api/v1/tools/notable-health/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:54.965877+00:00",
+      "sha256": "c6c7f2c6cffadf947f5ead75854add18d3d6c5a2610ea40eb54139f00aca8bec",
+      "rows_read": 27
+    },
+    {
+      "tool_slug": "optimove",
+      "url": "https://www.usedby.ai/api/v1/tools/optimove/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:06:58.346876+00:00",
+      "sha256": "e881d1b16b2886045967222e56da75afba1b646636b26c6575e727eec7b7d852",
+      "rows_read": 51
+    },
+    {
+      "tool_slug": "owkin",
+      "url": "https://www.usedby.ai/api/v1/tools/owkin/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:01.623944+00:00",
+      "sha256": "9306bd420b8a57205ea58b1f27221d17bf1d6fbab1943afdc337f93aaa592492",
+      "rows_read": 5
+    },
+    {
+      "tool_slug": "pathai",
+      "url": "https://www.usedby.ai/api/v1/tools/pathai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:04.829227+00:00",
+      "sha256": "dd3b682f80f882f69b97652842d86cd314fa72d87c6bd2669887232e94a836ce",
+      "rows_read": 15
+    },
+    {
+      "tool_slug": "perplexity",
+      "url": "https://www.usedby.ai/api/v1/tools/perplexity/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:08.427597+00:00",
+      "sha256": "c0e68501008822eb1607cf6194eed80e4af58f057651a66e08e9a09b72d962be",
+      "rows_read": 35
+    },
+    {
+      "tool_slug": "persado",
+      "url": "https://www.usedby.ai/api/v1/tools/persado/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:11.820809+00:00",
+      "sha256": "eb5d3e5c967384c967d9e3a157768d3b64ce5568b19e04d45c264b2b228ed6b4",
+      "rows_read": 22
+    },
+    {
+      "tool_slug": "photoroom",
+      "url": "https://www.usedby.ai/api/v1/tools/photoroom/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:15.153932+00:00",
+      "sha256": "21cfc438a6f750bbe19555ea4281d372cd134f8ec0beeb825a33b348afcdfcb1",
+      "rows_read": 28
+    },
+    {
+      "tool_slug": "prezent",
+      "url": "https://www.usedby.ai/api/v1/tools/prezent/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:18.542285+00:00",
+      "sha256": "fe70f65a1ce817e752667fd2a9035a4663ff1124eefc09054ba26cbc6177959e",
+      "rows_read": 15
+    },
+    {
+      "tool_slug": "profound",
+      "url": "https://www.usedby.ai/api/v1/tools/profound/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:21.908537+00:00",
+      "sha256": "162e082a2b26de20f2a446d5764bf310d34da1cf5f86e0781dbe512433fe72e1",
+      "rows_read": 43
+    },
+    {
+      "tool_slug": "qa-wolf",
+      "url": "https://www.usedby.ai/api/v1/tools/qa-wolf/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:25.189368+00:00",
+      "sha256": "74dfca120d1ee0cec19289c42d316c2d7c326a4420faede0a54934dce81318fa",
+      "rows_read": 39
+    },
+    {
+      "tool_slug": "ramp",
+      "url": "https://www.usedby.ai/api/v1/tools/ramp/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:28.730021+00:00",
+      "sha256": "a9de9a8154f69a1952b18d0e651c6151193c6c2a3a4e7e2ea9ea19c84826969a",
+      "rows_read": 71
+    },
+    {
+      "tool_slug": "regal",
+      "url": "https://www.usedby.ai/api/v1/tools/regal/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:32.225965+00:00",
+      "sha256": "412b3400494c9ff01cdf648100b4528b9a1a75cd563935d89b1c1c9adc7abc82",
+      "rows_read": 43
+    },
+    {
+      "tool_slug": "replit",
+      "url": "https://www.usedby.ai/api/v1/tools/replit/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:35.765536+00:00",
+      "sha256": "64c1fdad4bf34424f896583c6cc349bcc27899f9ac8e161e8c1a6087eb10ea9b",
+      "rows_read": 46
+    },
+    {
+      "tool_slug": "retell-ai",
+      "url": "https://www.usedby.ai/api/v1/tools/retell-ai/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:39.150740+00:00",
+      "sha256": "cfc1dffef61babe74f9fc922a2d6235b9f4532b27ee3d2f649ab48cf9273356b",
+      "rows_read": 39
+    },
+    {
+      "tool_slug": "retool",
+      "url": "https://www.usedby.ai/api/v1/tools/retool/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:42.807091+00:00",
+      "sha256": "9eb0361999af25df3771105a527c10e205ea4d69964546dff16a8c6dc3d049be",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "rossum",
+      "url": "https://www.usedby.ai/api/v1/tools/rossum/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:46.267550+00:00",
+      "sha256": "0c0a4906f51770f8eba05b6c27ba13e920a67a58f582bbbc094a5332aa783061",
+      "rows_read": 40
+    },
+    {
+      "tool_slug": "scribe",
+      "url": "https://www.usedby.ai/api/v1/tools/scribe/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:49.897748+00:00",
+      "sha256": "53e729942c062288eea05a4cc11f9629f850464814b376afa2ec3053a92eba29",
+      "rows_read": 19
+    },
+    {
+      "tool_slug": "scrunch",
+      "url": "https://www.usedby.ai/api/v1/tools/scrunch/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:53.292056+00:00",
+      "sha256": "4cc94751aa300ab4cc1af946e2a1e5d2412bb06d168f7b4c98371ebede74a4f4",
+      "rows_read": 24
+    },
+    {
+      "tool_slug": "sentinelone",
+      "url": "https://www.usedby.ai/api/v1/tools/sentinelone/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:07:56.618467+00:00",
+      "sha256": "d07e70e11ad3831974b99f0a4fe87d19254d184846153a45635821e537cbbe09",
+      "rows_read": 48
+    },
+    {
+      "tool_slug": "servicenow",
+      "url": "https://www.usedby.ai/api/v1/tools/servicenow/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:00.235791+00:00",
+      "sha256": "0a939c2416dc29499b76d2dfa95952d5f74d6e0f9ac1eaee72e23f8da50de0be",
+      "rows_read": 66
+    },
+    {
+      "tool_slug": "sierra",
+      "url": "https://www.usedby.ai/api/v1/tools/sierra/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:03.747009+00:00",
+      "sha256": "92abdc088a7d85f03653f9e4b256be17ac32ad25a933f66e187a3bcf22193c55",
+      "rows_read": 62
+    },
+    {
+      "tool_slug": "snyk",
+      "url": "https://www.usedby.ai/api/v1/tools/snyk/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:07.103493+00:00",
+      "sha256": "45764d32e3cac0ca23716bb3f3f3927ef24c7d137d95510a6fdeef96b6dc8612",
+      "rows_read": 33
+    },
+    {
+      "tool_slug": "sourcegraph",
+      "url": "https://www.usedby.ai/api/v1/tools/sourcegraph/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:10.405862+00:00",
+      "sha256": "a662945ad27790bc8b023b1dcc699f1eed5570b87eff6b7ce1709c1a35846e48",
+      "rows_read": 29
+    },
+    {
+      "tool_slug": "speakeasy",
+      "url": "https://www.usedby.ai/api/v1/tools/speakeasy/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:13.860746+00:00",
+      "sha256": "cbcbb6709904b3634fd51d6f8445ba991eb0d68fe056581a875d72c2a4042dea",
+      "rows_read": 47
+    },
+    {
+      "tool_slug": "spotdraft",
+      "url": "https://www.usedby.ai/api/v1/tools/spotdraft/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:17.330035+00:00",
+      "sha256": "6035f99f883e4a11acc6cc45ee11663bcaab284027cbbbb641bce0e123e2c845",
+      "rows_read": 36
+    },
+    {
+      "tool_slug": "suki",
+      "url": "https://www.usedby.ai/api/v1/tools/suki/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:19.636645+00:00",
+      "sha256": "ca42b8434c71555ba3a66ee6c3a1be7b59995d4d11ac72aa54710f294b171e5f",
+      "rows_read": 21
+    },
+    {
+      "tool_slug": "synthesia",
+      "url": "https://www.usedby.ai/api/v1/tools/synthesia/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:23.235847+00:00",
+      "sha256": "91fe1acacfe2ab2f7a3205d702d72f0b46f645ceb3e478ac5e976a24d29748e8",
+      "rows_read": 85
+    },
+    {
+      "tool_slug": "talkdesk",
+      "url": "https://www.usedby.ai/api/v1/tools/talkdesk/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:26.738628+00:00",
+      "sha256": "a17c48678bd62b361ff6556bc84e2a50760963b55f7227152956c8655e16a4b5",
+      "rows_read": 51
+    },
+    {
+      "tool_slug": "textio",
+      "url": "https://www.usedby.ai/api/v1/tools/textio/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:30.241979+00:00",
+      "sha256": "14221cfaf6950cb15fffbd40b0d3d92c6feae73a795123071850ce17336aa853",
+      "rows_read": 29
+    },
+    {
+      "tool_slug": "tidio",
+      "url": "https://www.usedby.ai/api/v1/tools/tidio/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:33.796571+00:00",
+      "sha256": "e09ca91c916276fceacc6e197f5f9740e54c47b98a74824691b0a1048472a051",
+      "rows_read": 50
+    },
+    {
+      "tool_slug": "tractable",
+      "url": "https://www.usedby.ai/api/v1/tools/tractable/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:37.001152+00:00",
+      "sha256": "0be82ad7efe46a6d674b7b6e8c8bfecd1c3c16e7ddf89414762384bb7e3b831e",
+      "rows_read": 15
+    },
+    {
+      "tool_slug": "unit21",
+      "url": "https://www.usedby.ai/api/v1/tools/unit21/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:40.378643+00:00",
+      "sha256": "82c535c71c16957cd66f0cdd95c721074829363b59624cff7e118dbbf44dbb4c",
+      "rows_read": 37
+    },
+    {
+      "tool_slug": "vanta",
+      "url": "https://www.usedby.ai/api/v1/tools/vanta/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:43.856844+00:00",
+      "sha256": "84f5934b31f1c23547a06036dc79e00f008bf51bf5f703f922d7e5b68e88e982",
+      "rows_read": 56
+    },
+    {
+      "tool_slug": "weights-and-biases",
+      "url": "https://www.usedby.ai/api/v1/tools/weights-and-biases/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:47.272191+00:00",
+      "sha256": "23482ebb197b1c131ab42004c0da994bf5b4cba76fefc222672e5f4b395fd2c1",
+      "rows_read": 58
+    },
+    {
+      "tool_slug": "wispr-flow",
+      "url": "https://www.usedby.ai/api/v1/tools/wispr-flow/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:50.764171+00:00",
+      "sha256": "e547119ccd49e708e8ba671c580d8656b7c1e374a9a97c32fea77800adad4284",
+      "rows_read": 21
+    },
+    {
+      "tool_slug": "zapier",
+      "url": "https://www.usedby.ai/api/v1/tools/zapier/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:54.259180+00:00",
+      "sha256": "d3eec3a61c6c7b4a09bc8259ec7eb5fcb1d4b967c931c86acc36a16367dc0c33",
+      "rows_read": 100
+    },
+    {
+      "tool_slug": "zip",
+      "url": "https://www.usedby.ai/api/v1/tools/zip/customers?limit=100",
+      "retrieved_at": "2026-12-03T11:08:57.628412+00:00",
+      "sha256": "8a95273ffdfc64dfbd630d40bf8f88e8e5293a5144f802d61d0ce883e7354118",
+      "rows_read": 38
+    }
+  ],
+  "maintenance_date_note": "Original collection receipts and per-row upstream dates are preserved. The latest_source_review and maintenance_api_receipts describe this maintenance run. A reviewed alternative source does not inherit the API-selected source publication date."
 }
