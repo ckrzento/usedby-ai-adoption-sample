@@ -16,7 +16,7 @@ pretty_name: usedby public AI adoption sample
 
 Use this dataset to find a documented example of a company using an AI tool. Each row links the company and tool to a usedby claim and its original public source.
 
-**500 relationships · 100 tools · 463 companies**
+**500 relationships · 100 tools · 462 companies**
 
 Example: **Intercom** and **Claude**. [Public claim](https://www.usedby.ai/claims/cmjzggc8c00rn569kaflxnkkp) · [Original source](https://www.intercom.com/blog/fin-2-powered-by-anthropic-claude-llm).
 
@@ -58,11 +58,15 @@ Example: **Intercom** and **Claude**. [Public claim](https://www.usedby.ai/claim
 
 ## How the sample is built
 
-The exporter starts from the [public tool directory](https://www.usedby.ai/tools). Within each category it orders tools by confirmed relationship count, then slug. It takes one tool per category per round, in category slug order, up to 100 tools. For each tool it reads the first 100 public customer rows. It keeps distinct company–tool pairs marked `CONFIRMED` with a public source and a recorded proof check. Known withdrawn URLs and previously rejected claim/source pairs are excluded. Monthly builds produce review candidates. A release may contain fewer rows after evidence review.
+The exporter starts from the [public tool directory](https://www.usedby.ai/tools). Within each category it orders tools by confirmed relationship count, then slug. It takes one tool per category per round, in category slug order, up to 100 tools. For each tool it reads the first 100 public customer rows. It keeps distinct company–tool pairs marked `CONFIRMED` with a public source and a recorded proof check. Known withdrawn URLs and previously rejected claim/source pairs are excluded. Monthly builds produce review candidates. If review cannot establish 500 supported pairs, maintenance preserves the last complete release.
 
 The sample takes one relationship per tool each round, in tool slug order, up to 500 rows. Each tool contributes its non-stale records first, then its most recently checked records. Company slug breaks ties. The [manifest](https://github.com/ckrzento/usedby-ai-adoption-sample/blob/main/manifest.json) records the inventory, response hashes, counts and collection times.
 
-The latest maintenance run rechecked 500 published relationships, retained 499 and replaced 1. Direct reads were compared with previously reviewed evidence. The [review log](https://github.com/ckrzento/usedby-ai-adoption-sample/blob/main/source-checks.json) records exceptions, alternate publisher pages and decisions.
+The 2026-12-03 maintenance run rechecked all 500 published relationships, retained 496 and replaced 4. Seven retained relationships received a stronger or accessible primary source. The [review log](https://github.com/ckrzento/usedby-ai-adoption-sample/blob/main/source-checks.json) records dated decisions, examined URLs, evidence descriptions, retrieval limitations and prior decisions. Indexed primary bodies were used where direct reads were blocked. Four additions were independently checked against the public API and their primary sources.
+
+The removed rows are Crossbeam–Drata and Fortinet–Drata (the sources describe SafeBase), Deutsche Bahn–DeepL (no accessible current primary body recovered), and Apiture–Speakeasy (no substantive primary account on the cited page). Their replacements are Oz Forensics–Drata, Jellyfish–Drata, Merck KGaA–DeepL and MoonPay–Speakeasy. Removal means the evidence failed this review, not that usage ended.
+
+Monthly maintenance preserves valid relationships and only publishes a complete reviewed set of 500. The exporter produces candidates; its output is not itself a verified release. API-selected source URLs can differ from the independently reviewed URLs in this dataset. Source review dates are in the audit; upstream capture and verification dates in the data remain distinct.
 
 ## Interpretation
 
