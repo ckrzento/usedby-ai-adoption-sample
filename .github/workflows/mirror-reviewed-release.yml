@@ -1,0 +1,39 @@
+name: Mirror reviewed release to Hugging Face
+on:
+  push:
+    branches: [main]
+    paths:
+      - data.jsonl
+      - manifest.json
+      - README.md
+      - CITATION.cff
+      - source-checks.json
+      - scripts/datasets/publish_release.py
+      - .github/workflows/mirror-reviewed-release.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: reviewed-release-huggingface
+  cancel-in-progress: false
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate release contracts
+        run: python3 -m unittest discover -s scripts/datasets -p 'test_*.py'
+      - name: Publish reviewed bytes through a Hugging Face PR
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::error::missing_HF_TOKEN: add the dataset-scoped Hugging Face token as repository secret HF_TOKEN"
+            exit 1
+          fi
+          python3 scripts/datasets/publish_release.py mirror
